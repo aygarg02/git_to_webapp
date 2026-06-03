@@ -4,6 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
+    print("this fxn is being called ")
     return {
         "message": "Hello World from Azure App Service"
     }

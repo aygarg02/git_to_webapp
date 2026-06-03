@@ -28,3 +28,6 @@ jobs:
       - name: Push Docker Image
         run: |
           docker push ${{ secrets.ACR_LOGIN_SERVER }}/inference-api:${{ github.sha }}
+      - name: Push Latest Tag
+        run: |
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/inference-api:latest
