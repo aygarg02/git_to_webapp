@@ -23,11 +23,11 @@ jobs:
 
       - name: Build Docker Image
         run: |
-          docker build -t ${{ secrets.ACR_LOGIN_SERVER }}/inference-api:${{ github.sha }} .
+          docker build -t ${{ secrets.ACR_LOGIN_SERVER }}/inference-api1:${{ github.sha }} .
 
       - name: Push Docker Image
         run: |
-          docker push ${{ secrets.ACR_LOGIN_SERVER }}/inference-api:${{ github.sha }}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/inference-api1:${{ github.sha }}
       - name: Push Latest Tag
         run: |
-          docker push ${{ secrets.ACR_LOGIN_SERVER }}/inference-api:latest
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/inference-api1:latest
